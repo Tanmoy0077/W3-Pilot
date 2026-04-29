@@ -10,4 +10,5 @@ dependencies = [
     "langchain-mcp-adapters>=0.2.2",
     "langchain-openai>=1.2.1",
     "pyfiglet>=1.0.4",
+    "rich>=15.0.0",
 ]
