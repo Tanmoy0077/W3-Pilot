@@ -1,0 +1,13 @@
+[project]
+name = "browser-agent"
+version = "0.1.0"
+description = "AI-powered browser automation agent with natural language commands"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "langchain>=1.2.15",
+    "langchain-google-genai>=4.2.2",
+    "langchain-mcp-adapters>=0.2.2",
+    "langchain-openai>=1.2.1",
+    "pyfiglet>=1.0.4",
+]
